@@ -1,0 +1,25 @@
+#include <iostream>
+#include <clocale>
+using namespace std;
+
+int main()
+{
+    setlocale(LC_ALL, "Russian");
+
+    int a;
+
+    do
+    {
+        cout << "Введите пульс покоя (от 30 до 120): ";
+        cin >> a;
+    } while (a < 30 || a > 120);
+
+    if (a < 60)
+        cout << "Пульс меньше 60";
+    else if (a <= 80)
+        cout << "Пульс от 60 до 80 включительно";
+    else
+        cout << "Пульс выше 80";
+
+    return 0;
+}
